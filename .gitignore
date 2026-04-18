@@ -1,0 +1,14 @@
+node_modules
+.DS_Store
+dist
+.vite
+.env
+.env.local
+.env.*
+**/.env
+**/.env.local
+coverage
+*.log
+pnpm-lock.yaml
+npm-debug.log*
+yarn.lock
